@@ -45,12 +45,12 @@
 <td width="62%" valign="top">
 
 ```yaml
-name:       Thimira Hansana
-location:   Sri Lanka 🇱🇰
-university: NSBM Green University
-degree:     BSc (Hons) Computer Science — First Class Honours
-status:     Graduate — actively building & innovating
-workplace:  University of Ruhuna — Faculty of Technology
+name      :  Thimira Hansana
+location  :  Sri Lanka 🇱🇰
+university:  NSBM Green University
+status    :  Graduate
+degree    :  BSc (Hons) Computer Science - First Class Honours
+workplace :  Faculty of Technology, University of Ruhuna, Matara, Sri Lanka
 
 focus_areas:
   - Artificial Intelligence & Machine Learning
