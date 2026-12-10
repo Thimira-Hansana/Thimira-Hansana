@@ -4,7 +4,7 @@
 <!--                        HEADER BANNER                           -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Thimira%20Hansana&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Building%20Intelligent%20Systems%20%7C%20CS%20Undergraduate%20%40%20NSBM&descAlignY=58&descSize=16&descColor=7dd3fc" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Thimira%20Hansana&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Building%20Intelligent%20Systems%20%7C%20CS%20Graduate%20%40%20NSBM&descAlignY=58&descSize=16&descColor=7dd3fc" width="100%"/>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--                     TYPING ANIMATION                           -->
