@@ -48,8 +48,9 @@
 name:       Thimira Hansana
 location:   Sri Lanka 🇱🇰
 university: NSBM Green University
-degree:     BSc (Hons) Computer Science
-status:     Undergraduate — actively building
+degree:     BSc (Hons) Computer Science — First Class Honours
+status:     Graduate — actively building & innovating
+workplace:  University of Ruhuna — Faculty of Technology
 
 focus_areas:
   - Artificial Intelligence & Machine Learning
